@@ -1,0 +1,80 @@
+// ============================================
+// FILE: .env
+// ============================================
+NODE_ENV=development
+PORT=3000
+
+# SQL Server Configuration (Your Credentials)
+DB_SERVER=localhost
+DB_DATABASE=ProductDB
+DB_USER=internship_test
+DB_PASSWORD=rith_adric23
+DB_PORT=1433
+DB_ENCRYPT=false
+DB_TRUST_SERVER_CERTIFICATE=true
+
+# CORS
+CORS_ORIGIN=*
+
+// ============================================
+// FILE: package.json
+// ============================================
+{
+  "name": "internships",
+  "version": "1.0.0",
+  "description": "Product CRUD API - Internship Test",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["express", "sql-server", "crud", "api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mssql": "^10.0.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "joi": "^17.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+
+// ============================================
+// SQL: Create Database & Table (Run in SQL Server)
+// ============================================
+/*
+-- 1. Create Database
+CREATE DATABASE ProductDB;
+GO
+
+-- 2. Use Database
+USE ProductDB;
+GO
+
+-- 3. Create Products Table (Exactly as per PDF)
+CREATE TABLE PRODUCTS (
+    PRODUCTID INT PRIMARY KEY IDENTITY(1,1),
+    PRODUCTNAME NVARCHAR(100) NOT NULL,
+    PRICE DECIMAL(10, 2) NOT NULL,
+    STOCK INT NOT NULL
+);
+GO
+
+-- 4. Insert Sample Data for Testing
+INSERT INTO PRODUCTS (PRODUCTNAME, PRICE, STOCK) VALUES
+('iPhone 15 Pro', 999.99, 50),
+('Samsung Galaxy S24', 849.50, 30),
+('MacBook Pro M3', 2499.00, 15),
+('iPad Pro 12.9', 1099.00, 25),
+('AirPods Pro 2', 249.99, 100);
+GO
+
+-- 5. Verify Data
+SELECT * FROM PRODUCTS;
+GO
+*/
