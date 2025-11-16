@@ -17,7 +17,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(loggerMiddleware);
 
-// Health check endpoint
+// Check endpoint
 app.get('/health', async (req, res) => {
   try {
     const pool = await sql.connect(dbConfig);

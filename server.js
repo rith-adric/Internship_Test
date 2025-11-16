@@ -9,9 +9,6 @@ dotenv.config();
 const PORT = process.env.PORT || 3000;
 let server;
 
-/**
- * Start the server and connect to database
- */
 const startServer = async () => {
   try {
     // Connect to database
@@ -21,7 +18,7 @@ const startServer = async () => {
     console.log(`👤 User: ${dbConfig.user}`);
     
     // Start Express server
-    server = app.listen(PORT, () => {
+    server = app.listen(PORT, '0.0.0.0', () => {
       console.log(`\n+ Server running on http://localhost:${PORT}`);
       console.log(`+ Environment: ${process.env.NODE_ENV || 'development'}`);
     });
@@ -56,6 +53,4 @@ const gracefulShutdown = async () => {
 // Handle shutdown signals
 process.on('SIGTERM', gracefulShutdown);
 process.on('SIGINT', gracefulShutdown);
-
-// Start the server
 startServer();

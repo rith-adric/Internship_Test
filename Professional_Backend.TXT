@@ -161,18 +161,3 @@ Centralized error management:
 3. **Implement Service** → `product.service.js`
 4. **Add Repository Method** → `product.repository.js`
 5. **Test Each Layer** → Unit tests
-
-## 📦 Adding New Features
-
-Example: Add category management
-
-```
-1. Create category.repository.js
-2. Create category.service.js
-3. Create category.controller.js
-4. Create category.routes.js
-5. Create category.validator.js
-6. Import in routes/index.js
-```
-
-Each feature is self-contained and independent!

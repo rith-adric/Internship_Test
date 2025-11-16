@@ -39,7 +39,7 @@ class ProductService {
    * @returns {Promise<Object>}
    */
   async createProduct(productData) {
-    // Additionall Logic: Like check for duplicate names, calculate discounts, etc.
+    // Additionall Logic: Like check for duplicate names, etc.
     return await this.repository.create(productData);
   }
 
@@ -57,8 +57,7 @@ class ProductService {
       throw ApiError.notFound(`Product with ID ${id} not found`);
     }
 
-    // Additionall Logic: Like validate price changes, check stock levels, etc.
-    
+    // Additionall Logic: Like validate check stock levels, etc.
     return await this.repository.update(id, productData);
   }
 
@@ -75,7 +74,6 @@ class ProductService {
       throw ApiError.notFound(`Product with ID ${id} not found`);
     }
     // Additionall Logic: Check if product is in orders, archive instead of delete, etc.
-    
     await this.repository.delete(id);
     return product;
   }

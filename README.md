@@ -1,21 +1,5 @@
 # Product CRUD API - Clean Architecture
 
-A professional, maintainable REST API built with **Clean Architecture** principles for managing products.
-
-## 📋 Table of Contents
-
-- [Features](#features)
-- [Architecture](#architecture)
-- [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
-- [API Endpoints](#api-endpoints)
-- [Environment Variables](#environment-variables)
-- [Database Schema](#database-schema)
-- [Testing](#testing)
-- [Code Quality](#code-quality)
-
----
-
 ## ✨ Features
 
 - ✅ **Clean Architecture** with separation of concerns
@@ -111,14 +95,14 @@ backend/
 
 - Node.js (v18 or higher)
 - SQL Server (2019 or higher)
-- npm or yarn
+- npm
 
 ### Installation
 
 1. **Clone the repository**
 ```bash
 git clone <repository-url>
-cd backend
+cd crud_productss
 ```
 
 2. **Install dependencies**
@@ -246,9 +230,9 @@ POST /products
 Content-Type: application/json
 
 {
-  "productName": "iPhone 15 Pro",
-  "price": 999.99,
-  "stock": 50
+  "productName": "IPhone 22 Promax",
+  "price": 2999.99,
+  "stock": 26
 }
 ```
 
@@ -324,25 +308,6 @@ DELETE /products?id=1
 }
 ```
 
----
-
-## ⚙️ Environment Variables
-
-| Variable | Description | Default | Required |
-|----------|-------------|---------|----------|
-| `NODE_ENV` | Environment (development/production) | `development` | No |
-| `PORT` | Server port | `3000` | No |
-| `DB_SERVER` | SQL Server host | `localhost` | Yes |
-| `DB_DATABASE` | Database name | `ProductDB` | Yes |
-| `DB_USER` | Database user | - | Yes |
-| `DB_PASSWORD` | Database password | - | Yes |
-| `DB_PORT` | Database port | `1433` | No |
-| `DB_ENCRYPT` | Enable encryption | `false` | No |
-| `DB_TRUST_SERVER_CERTIFICATE` | Trust certificate | `true` | No |
-| `CORS_ORIGIN` | Allowed origins | `*` | No |
-
----
-
 ## 🗄️ Database Schema
 
 ```sql
@@ -365,13 +330,7 @@ CREATE TABLE PRODUCTS (
 
 ---
 
-## 🧪 Testing
-
-### Manual Testing
-
-Use the provided `api-test.http` file with VS Code REST Client extension.
-
-### Example cURL Commands
+## 🧪 Testing Example URLs
 
 ```bash
 # Get all products
@@ -395,8 +354,6 @@ curl -X DELETE "http://localhost:3000/products?id=1"
 ```
 
 ---
-
-## 📊 Code Quality
 
 ### Design Patterns Used
 
@@ -427,38 +384,9 @@ curl -X DELETE "http://localhost:3000/products?id=1"
 
 ---
 
-## 🔧 Maintenance
-
-### Adding New Features
-
-1. Create repository method in `repositories/`
-2. Add business logic in `services/`
-3. Create controller in `controllers/`
-4. Define routes in `routes/`
-5. Add validation in `validators/`
-
-### Example: Adding Categories
-
-```
-1. src/repositories/category.repository.js
-2. src/services/category.service.js
-3. src/controllers/category.controller.js
-4. src/routes/category.routes.js
-5. src/validators/category.validator.js
-6. Import in src/routes/index.js
-```
-
----
-
-## 📝 License
-
-MIT
-
----
-
 ## 👤 Author
 
-Internship Project - 2025
+Internship Project - 2025 (Choeun Sothearith)
 
 ---
 
@@ -472,6 +400,6 @@ Internship Project - 2025
 
 ---
 
-## 📞 Support
+## 📞 Telegram
 
-For support, email your supervisor or open an issue in the repository.
+@rith_adric
